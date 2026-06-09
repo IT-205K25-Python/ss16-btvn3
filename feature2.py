@@ -4,12 +4,30 @@ patients = [
 ]
 
 def validate_gender(gender_input):
+    """
+    Function: Validate the patient's gender input.
+
+    Args:
+        gender_input (str): Gender text entered by the user.
+
+    Returns:
+        bool: True if gender is valid, otherwise False.
+    """
     gender = gender_input.strip().lower()
     if(gender == "nam" or gender_input == "nu"):
         return True
     return False
 
 def add_patient(patient_list):
+    """
+    Function: Add a new patient record to the patient list.
+
+    Args:
+        patient_list (list): List used to store patient records.
+
+    Returns:
+        None
+    """    
     while True:
         id = input("Nhập mã bệnh nhân: ")
         if(len(id.strip()) == 0):

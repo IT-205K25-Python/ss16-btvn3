@@ -4,12 +4,31 @@ patients = [
 ]
 
 def find_patient_index(patient_list, patient_id):
+    """
+    Function: Find a patient by patient ID.
+
+    Args:
+        patient_list (list): List of patient records.
+        patient_id (str): Patient ID to search for.
+
+    Returns:
+        int: Patient index if found, otherwise -1.
+    """
     for i in range(len(patient_list)):
         if(patient_list[i][0] == patient_id):
             return i
     return -1
 
 def update_diagnosis(patient_list):
+    """
+    Function: Update the diagnosis of a patient by patient ID.
+
+    Args:
+        patient_list (list): List of patient records.
+
+    Returns:
+        None
+    """
     while True:
         id = input("Nhập mã bệnh nhân cần cập nhật: ")
         if(len(id.strip()) == 0):
